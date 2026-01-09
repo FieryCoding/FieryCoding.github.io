@@ -1,0 +1,9 @@
+body {
+    background-color: grey;
+    margin: 0;
+}
+.navbar {
+    background-color: black;
+    color: white;
+    font-weight: bold;
+}
